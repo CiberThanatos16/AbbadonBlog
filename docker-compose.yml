@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:16
+    container_name: abbadon_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./Backend/db/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+
+volumes:
+  pgdata:
+
+  ##NOTA: Para que el contenedor de la base de datos funcione correctamente, asegúrate de que el puerto sea 5433 y no el puerto 5432 
