@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import client from "../api/client";
 import "./panel.css";
 
-const FILES_URL = "http://localhost:3000/uploads";
+import { FILES_URL } from "../config";
 const CATEGORIES = ["Mapas", "Armas", "Monstruos", "Personajes", "Sonidos"];
 
 const EMPTY_FORM = {

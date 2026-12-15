@@ -3,7 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import { ModCover } from "../components/ModCover";
 import client from "../api/client";
 
-const FILES_URL = "http://localhost:3000/uploads";
+import { FILES_URL } from "../config";
 
 const splitLines = (text) =>
   String(text ?? "").split("\n").map((l) => l.trim()).filter(Boolean);
