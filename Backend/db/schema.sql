@@ -22,11 +22,6 @@ CREATE TABLE mod (
     description TEXT NOT NULL,
     requirements TEXT NOT NULL,
 
-    
-    
-    
-    
-
     created_at TIMESTAMPTZ DEFAULT now(),
 
     admin_id INTEGER REFERENCES admin(id) ON DELETE CASCADE

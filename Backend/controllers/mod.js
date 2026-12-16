@@ -1,6 +1,6 @@
 const fs = require("fs/promises");
 const pool = require('../config/db');
-const { uploadToR2 } = require("../config/r2");
+const { uploadToR2, deleteFromR2 } = require("../config/r2");
 
 // Obtener todos los mods
 exports.getMods = async (req, res) => {

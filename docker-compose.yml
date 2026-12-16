@@ -12,6 +12,10 @@ services:
     volumes:
       - pgdata:/var/lib/postgresql/data
       - ./Backend/db/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+  adminer:
+    image: adminer
+    ports:
+      - "8080:8080"
 
 volumes:
   pgdata:
