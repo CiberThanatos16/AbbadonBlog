@@ -1,2 +1,2 @@
 export const API_URL = import.meta.env.VITE_API_URL;
-export const FILES_URL = `${API_URL}/uploads`;
+export const FILES_URL = "https://pub-38f088375ac647bfb8b78fed9c15d295.r2.dev"; // clave publica de R2 para acceder a los archivos subidos, no es secreta y puede estar en el frontend.

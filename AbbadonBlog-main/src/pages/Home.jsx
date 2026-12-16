@@ -3,7 +3,7 @@ import client from "../api/client";
 import { Link } from "react-router-dom";
 import { ModCover } from "../components/ModCover";
 
-export const FILES_URL = import.meta.env.VITE_FILES_URL;
+import { FILES_URL } from "../config";
 
 const normalizeMod = (m) => ({
   ...m,
